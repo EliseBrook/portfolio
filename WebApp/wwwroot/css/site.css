@@ -1,3 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap');
+
+:root {
+    --primary: #957186;
+    --primary-light: #D9B8C4;
+    --secondary-bg: #703D57;
+    --accent: #241715;
+}
+
+.text-primary-light {
+    color: #ffd8dd;
+}
+
+
+
+
+
+html, body {
+    font-family: "Nunito Sans", sans-serif;
+}
+
+
+
 html {
   font-size: 14px;
 }
@@ -18,7 +41,9 @@ html {
 }
 
 body {
-  margin-bottom: 60px;
+    margin-bottom: 60px;
+    background: var(--primary-light);
+    color: var(--accent);
 }
 
 .form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
@@ -29,3 +54,41 @@ body {
 .form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
   text-align: start;
 }
+
+.navbar, navbar-nav {
+    background: var(--secondary-bg);
+    display: flex;
+    justify-content: space-around;
+    padding: 1rem;
+}
+
+    .navbar a {
+        color: white;
+    }
+
+        .navbar a:hover {
+            color: var(--primary-light);
+        }
+
+.nav-bold {
+    font-weight: 700;
+}
+
+footer {
+    background: var(--secondary-bg);
+    color: white;
+}
+
+button,
+.btn {
+    background: var(--primary);
+    border: 1px solid var(--accent);
+    color: var(--accent);
+}
+
+hr,
+.card,
+.panel {
+    border-color: var(--accent);
+}
+
